@@ -1,0 +1,44 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Logs and outputs
+*.log
+outputs/
+runs/
+wandb/
+tensorboard/
+lightning_logs/
+
+# Model weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Medical data
+data/private/
+*.dcm
+*.nii
+*.nii.gz
+*.mha
+*.nrrd
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+"@ | Set-Content -Encoding UTF8 .gitignore
